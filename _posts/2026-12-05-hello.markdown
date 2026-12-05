@@ -1,0 +1,9 @@
+---
+layout: post
+title:  "Hello!"
+date:   2026-12-05 13:40:36 +0530
+categories: jekyll update
+---
+# Welcome to my blog page!
+This is where I will post interesting discoveries and cool things I learned.
+
