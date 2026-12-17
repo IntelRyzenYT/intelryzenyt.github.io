@@ -74,11 +74,19 @@ A pure-swift userspace TCP stack designed to work over a `ByteStream` interface.
 
 ---
 
-### PlaygroundLoader
+### PlayLoader
 
-An entirely on-device sideloader designed to run inside the Swift Playground app
+An entirely on-device sideloader designed to run inside the Swift Playground app!
 
-More details coming soon!
+Uses:
+- swift-rsd
+- ZIPFoundation
+- PlayProxy
+- StosSign
+
+To install the apps!
+
+[GitHub Repository](https://github.com/PlayLoader/PlayLoader)
 
 
 # Open Source
